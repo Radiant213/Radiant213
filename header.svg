@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F17"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0B0F17"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="190" rx="14" fill="url(#bg)"/>
+  <rect width="900" height="190" rx="14" fill="url(#grid)"/>
+  <rect width="900" height="190" rx="14" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="898.5" height="188.5" rx="13.25" stroke="#1E293B" stroke-width="1.5"/>
+  <path d="M0 154 C160 128, 300 176, 460 150 C620 124, 750 170, 900 144 L900 190 L0 190 Z" fill="#38BDF8" fill-opacity="0.06"/>
+  <path d="M0 166 C180 144, 340 184, 520 160 C700 138, 790 174, 900 156 L900 190 L0 190 Z" fill="#38BDF8" fill-opacity="0.10"/>
+  <text x="450" y="86" text-anchor="middle" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.5">Galang Ma&#x27;ruf Sherinian</text>
+  <text x="450" y="124" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="600" letter-spacing="0.2">Backend &amp; Full Stack Web Developer  ·  Linux Server &amp; Cloud</text>
+  <rect x="370" y="140" width="160" height="2" rx="1" fill="#38BDF8" fill-opacity="0.45"/>
+</svg>
