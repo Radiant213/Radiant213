@@ -78,7 +78,7 @@ I am a Backend and Full Stack Web Developer based in **Purwokerto, Central Java,
 ### Team & School Projects
 | Project | Role / Type | Description | Stack | Link |
 |---|---|---|---|---|
-| **Jurnal PKL** | Team (Diskominfo Banyumas — APTIKA) | Internal attendance, daily logbook, shared notes, calendar, printable PDF reports, and queued email reminders for PKL interns. | `Laravel 13` `Tailwind v4` `Alpine.js` `MySQL 8.4` `Docker` | [Live](https://jurnal.radiantcode.web.id) |
+| **Jurnal PKL** | Team (Diskominfo Banyumas — APTIKA) | Internal attendance, daily logbook, shared notes, calendar, printable PDF reports, and queued email reminders for PKL interns. | `Laravel 13` `Tailwind v4` `Alpine.js` `MySQL 8.4` `Docker` | [Live](https://jurnal.radiantcode.web.id) · [Repo](https://github.com/Radiant213/pkl-nexora) |
 | **Aozora Web** | Team (School Project) | School Japanese club web application with Filament admin panel and role-based permissions. | `Laravel 13` `Filament 5` `Spatie Permission` `MariaDB` | [Live](https://aozora.synchrolabs.site) |
 
 > **Client Work:** Systems built and maintained for **PT Yaksa Ersada Solusindo (PT YES)** (Internal Inventory System & Ticketing/Monitoring System) are hosted in private client repositories.
