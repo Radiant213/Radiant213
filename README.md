@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F17,50:111827,100:0B0F17&height=190&section=header&text=Galang%20Ma'ruf%20Sherinian&fontSize=38&fontColor=F8FAFC&fontAlignY=38&desc=Backend%20%26%20Full%20Stack%20Web%20Developer%20%7C%20Linux%20Server%20%26%20Cloud&descSize=16&descAlignY=58&descColor=38BDF8" />
+<img src="./header.svg" alt="Galang Ma'ruf Sherinian — Backend & Full Stack Web Developer" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=660&lines=Full+Stack+Web+Developer+%7C+Laravel+%C2%B7+React+%C2%B7+Next.js;Self-Hosted+Docker+%26+Ubuntu+VPS+Deployments;Building+Production+Web+Systems+%26+REST+APIs;AWS+Cloud+Learner+%7C+TOEIC+775+%7C+JLPT+N4)](https://git.io/typing-svg)
 
